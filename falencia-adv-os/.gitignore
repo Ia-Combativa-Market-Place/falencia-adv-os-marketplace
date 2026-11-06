@@ -1,0 +1,5 @@
+!.claude-plugin/
+!.claude-plugin/plugin.json
+__pycache__/
+*.pyc
+.DS_Store

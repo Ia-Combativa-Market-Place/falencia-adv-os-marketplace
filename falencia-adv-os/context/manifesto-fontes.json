@@ -1,0 +1,127 @@
+[
+  {
+    "id": "L01",
+    "titulo": "Lei 11.101/2005 — redações e alterações",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+    "data_captura": "2026-10-25T13:17:12.708662+00:00",
+    "encoding": "windows-1252",
+    "arquivo_bruto": "../../_planning/falencia/context-draft/raw-grande/lei-11101-2005.html",
+    "sha256_bruto": "1ea8f37f75648f6453294a052d579c2d0d7ca01777cecd16fe977d27f2297cd4",
+    "bytes": 633110,
+    "arquivo_leitura": "lei-11101-2005.md",
+    "sha256_leitura": "03851ef7b7ac9202748e27304d0dbeb70aa4a6b16b25f8d61f87fb22efa350d7",
+    "intervalo": "texto servido na captura; regimes temporais exigem enquadramento",
+    "validade": "rever antes de atendimento ou publicação; sem atualização automática",
+    "base_caminhos": "relativo a plugin-falencia/context/; brutos privados ignorados, fora do runtime"
+  },
+  {
+    "id": "L02",
+    "titulo": "Lei 11.101/2005 — texto compilado",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101compilado.htm",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101compilado.htm",
+    "data_captura": "2026-10-25T13:17:14.099268+00:00",
+    "encoding": "windows-1252",
+    "arquivo_bruto": "../../_planning/falencia/context-draft/raw-grande/lei-11101-compilada.html",
+    "sha256_bruto": "13530592d9711ce87b01bb3b8c5e9c36405887d65262397d207a913ed41e9163",
+    "bytes": 584055,
+    "arquivo_leitura": "lei-11101-compilada.md",
+    "sha256_leitura": "8e83c98a87134c311ac0c602419c19e3170c942557b56db2f9e1db420af2be3d",
+    "intervalo": "texto servido na captura; regimes temporais exigem enquadramento",
+    "validade": "rever antes de atendimento ou publicação; sem atualização automática",
+    "base_caminhos": "relativo a plugin-falencia/context/; brutos privados ignorados, fora do runtime"
+  },
+  {
+    "id": "L03",
+    "titulo": "Lei 14.112/2020 — reforma e transição",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14112.htm",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14112.htm",
+    "data_captura": "2026-10-25T13:17:14.911528+00:00",
+    "encoding": "iso8859-1",
+    "arquivo_bruto": "../../_planning/falencia/context-draft/raw-grande/lei-14112-2020.html",
+    "sha256_bruto": "f74101c182488e05d060355e7f3bc94643ac4562f058d652795d5f07f8717b61",
+    "bytes": 292307,
+    "arquivo_leitura": "lei-14112-2020.md",
+    "sha256_leitura": "431efbc4cb491f0bea99111a124ae535880865c06a436507e498696b34e54845",
+    "intervalo": "texto servido na captura; regimes temporais exigem enquadramento",
+    "validade": "rever antes de atendimento ou publicação; sem atualização automática",
+    "base_caminhos": "relativo a plugin-falencia/context/; brutos privados ignorados, fora do runtime"
+  },
+  {
+    "id": "L04",
+    "titulo": "Código de Processo Civil — aplicação subsidiária condicionada",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "data_captura": "2026-10-25T13:17:16.498144+00:00",
+    "encoding": "windows-1252",
+    "arquivo_bruto": "../../_planning/falencia/context-draft/raw-grande/cpc-2015.html",
+    "sha256_bruto": "7b220c6218021c2b6e84a3e93e64352ffdc817802002929ce72ff59688a11f55",
+    "bytes": 1691185,
+    "arquivo_leitura": "cpc-2015.md",
+    "sha256_leitura": "f198a93735a5dcb9d9deb2669291784dc1bda5d4ae3c17ca0dd51949a8e0a46d",
+    "intervalo": "texto servido na captura; regimes temporais exigem enquadramento",
+    "validade": "rever antes de atendimento ou publicação; sem atualização automática",
+    "base_caminhos": "relativo a plugin-falencia/context/; brutos privados ignorados, fora do runtime"
+  },
+  {
+    "id": "J01",
+    "url": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Sumulas/SumulasSTJ.pdf",
+    "url_final": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Sumulas/SumulasSTJ.pdf",
+    "data_captura": "2026-10-25T13:18:13.022513+00:00",
+    "arquivo_bruto": "../../_planning/falencia/context-draft/raw-grande/stj-sumulas-inteiro-teor.pdf",
+    "sha256_bruto": "bf92bdb1ae0d257379cdd8c5009e30152e6a91ca8a2dc631b15122962ec6e2a0",
+    "bytes": 40255386,
+    "intervalo": "edição servida na captura",
+    "validade": "rever antes de atendimento e publicação",
+    "titulo": "Publicação integral das Súmulas do STJ — uso limitado às Súmulas 29 e 361",
+    "arquivo_leitura": "stj-sumulas-falencia.md",
+    "sha256_leitura": "bb17d388389f1092fe08dd6d067793606ac228bca509cacc14b2405e674e4658",
+    "itens_consumidos": [
+      "Súmula 29",
+      "Súmula 361"
+    ],
+    "paginas_consumidas": {
+      "29": "109–110",
+      "361": "1189–1191"
+    },
+    "auxiliares_privados": [
+      {
+        "arquivo": "../../_planning/falencia/context-draft/raw-grande/stj-sumulas-inteiro-teor.txt",
+        "sha256": "47dcdb823554f8d66237851b8faa5a70210c2efa226deb0a7b2783d967d33b81"
+      },
+      {
+        "arquivo": "../../_planning/falencia/context-draft/raw-grande/stj-sumulas-inteiro-teor.fonte.json",
+        "sha256": "effcf11b9a73edb2150d8875713c611757ade508b03ec36755abf880a72fb0ee"
+      }
+    ],
+    "base_caminhos": "relativo a plugin-falencia/context/; brutos privados ignorados, fora do runtime"
+  },
+  {
+    "id": "J03",
+    "url": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D019106",
+    "url_final": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D019106",
+    "data_captura": "2026-10-25T13:18:13.593031+00:00",
+    "arquivo_bruto": "../../_planning/falencia/context-draft/raw-grande/stj-informativo-739.html",
+    "sha256_bruto": "74af16d395c531cffc7e51c6a0fd3ec1402b54dcfe1e46067232a79a1c0b334a",
+    "bytes": 142261,
+    "intervalo": "edição servida na captura",
+    "validade": "rever antes de atendimento e publicação",
+    "arquivo_leitura": "stj-informativo-739.md",
+    "sha256_leitura": "5323f687ce3b5fb96ffef2e3c39fee1f68d2042c36a45824d89855e3e1e27f64",
+    "base_caminhos": "relativo a plugin-falencia/context/; brutos privados ignorados, fora do runtime"
+  },
+  {
+    "id": "J04",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&num_processo_classe=2090066&sg_classe=REsp&tipo_pesquisa=T",
+    "url_final": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&num_processo_classe=2090066&sg_classe=REsp&tipo_pesquisa=T",
+    "data_captura": "2026-10-25T13:18:18.751004+00:00",
+    "arquivo_bruto": "../../_planning/falencia/context-draft/raw-grande/stj-tema-1250.html",
+    "sha256_bruto": "9713b5897009d450257fffea557a28c5d8f9411253bf2ba8a9a578148f29a365",
+    "bytes": 66204,
+    "intervalo": "edição servida na captura",
+    "validade": "rever antes de atendimento e publicação",
+    "arquivo_leitura": "stj-tema-1250.md",
+    "sha256_leitura": "85dba16774edfcd653acb6f1a0b55e7c919381db6367a1e2a4a5402dcc532026",
+    "base_caminhos": "relativo a plugin-falencia/context/; brutos privados ignorados, fora do runtime"
+  }
+]

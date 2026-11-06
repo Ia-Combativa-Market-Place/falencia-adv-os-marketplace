@@ -1,0 +1,163 @@
+{
+  "base_caminhos": "relativa à raiz do checkout; brutos ignorados, não distribuídos",
+  "registro_utc": "2026-10-25T21:57:12.430799+00:00",
+  "fonte_pesquisa_commit": "b81415aa8c56c6a7eeb6f5fa04cc24fc070e2747",
+  "plugin_base": "61404dc",
+  "metodo": "Respostas Firecrawl preservadas como JSON; SHA do JSON e do derivado, sem alegar hash dos bytes PDF originais para novas capturas. C01/C02/C04: PDFs anteriores e TXT preservados. Normalização somente de quebras/espaços e marcas Markdown para confronto literal.",
+  "capturas": [
+    {
+      "id": "C01",
+      "url": "https://www.stj.jus.br/docs_internet/revista/eletronica/stj-revista-sumulas-2010_9.pdf",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:27:52.268533+00:00",
+      "status": "captura prévia preservada do commit b81415a; trecho conferido pelo QA",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C01.pdf",
+      "sha256_bruto": "b2944ac9f526098711c3fbad4bb700440980397a435044da19a6a6324c5d9e99",
+      "bytes": 2506735,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C01.txt",
+      "sha256_derivado": "7b41effd1d40a1089f093b02c4672ecd9b9294d7ef58311a1fd9efa768c373d1",
+      "trecho_confirmado": "A correção monetária é devida (Súmula n. 36)."
+    },
+    {
+      "id": "C02",
+      "url": "https://processo.stj.jus.br/processo/julgamento/eletronico/documento/?O=JT&documento_sequencial=287340317&documento_tipo=integra&publicacao_data=20241213&registro_numero=202304004986",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:27:52.265622+00:00",
+      "status": "captura prévia preservada do commit b81415a; trecho conferido pelo QA",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C02.pdf",
+      "sha256_bruto": "b420752ccfea20a2b79300e627fbe175f2131d26510b3c6aaaa70defa32daec1",
+      "bytes": 279247,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C02.txt",
+      "sha256_derivado": "0b486684531434ee2199fb4d3e41e0e9afa5599212020ae90d42d56f81388aaf",
+      "trecho_confirmado": "As quantias mantidas em conta de registro podem ser objeto de pedido de restituição na falência, conforme o artigo 85 da Lei nº 11.101/2005, em razão da ausência de disponibilidade dos valores pela corretora."
+    },
+    {
+      "id": "C03",
+      "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=01%2F12%2F2016&num_registro=201201620643",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:54:50.459516+00:00",
+      "status": "Firecrawl PDF 200; inteiro teor extraído; trecho confirmado",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C03.json",
+      "sha256_bruto": "c0fd34f20edf212d301b449ed39eb37e0250592daf5360cc9b73c806f747b90e",
+      "bytes": 43274,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C03.md",
+      "sha256_derivado": "41c8b608d0c498bafd205533f33470859b24b60d424016f25cb43164629582f9",
+      "trecho_confirmado": "Se, com o aprofundamento da instrução probatória, for constatado que o autor não é o titular da relação jurídica deduzida na lide, o processo deverá ser extinto com a resolução do mérito, nos termos do art. 269, I, do CPC/73, pois o juiz, nessa hipótese, deverá rejeitar o pedido do autor."
+    },
+    {
+      "id": "C04",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:24:55.987610+00:00",
+      "status": "captura prévia preservada do commit b81415a; trecho conferido pelo QA",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C04.pdf",
+      "sha256_bruto": "e956c2a083bbbf1d92970e132d03a068a5d47eb20e26e51546f39d8efd5f4f9c",
+      "bytes": 133255,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C04.txt",
+      "sha256_derivado": "a35ceaad0fc9cc5ac7b68ee62bfd26da037490dac0549af9ea37a1f1f0942713",
+      "trecho_confirmado": "JULGO EXTINTAS, nos termos do art. 158, VI, da Lei 11.101/2005 c/c art. 5º, § 5º, da Lei n. 14.112/2020, as obrigações de [...], pois cumpridas as imposições legais, exceto em relação a eventuais débitos tributários.",
+      "fonte": "TJDFT, sentença de 1º grau de 12/06/2025, juízo de falências do DF; número e URL no relatório de incorporação fora do plugin e no manifesto privado"
+    },
+    {
+      "id": "C05",
+      "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=29%2F10%2F2015&num_registro=200600535944",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:54:50.363195+00:00",
+      "status": "Firecrawl PDF 200; inteiro teor extraído; trecho confirmado",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C05.json",
+      "sha256_bruto": "8597749b9814a02ab8a348b7161b8c65c65b2ca3e38c39ef7137c3ec3625d018",
+      "bytes": 52590,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C05.md",
+      "sha256_derivado": "f8a8ab119367f23f74884d767b3cd31d6016e367736f8715597959eba53c96a7",
+      "trecho_confirmado": "Desse modo, o pedido de extinção das obrigações do falido poderá ser deferido: [...] II) em menor extensão, quando atendidos apenas os requisitos da Lei Falimentar, mas sem a prova de quitação de todos os tributos, caso em que as obrigações tributárias não serão alcançadas pelo deferimento do pedido de extinção."
+    },
+    {
+      "id": "C06",
+      "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=30%2F05%2F2022&num_registro=201902322515",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:54:50.557149+00:00",
+      "status": "Firecrawl PDF 200; inteiro teor extraído; trecho confirmado",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C06.json",
+      "sha256_bruto": "16ca3a8c1cb62aacfa369b68ef79aad9b736fe01a64ad21f1e66eea35726192b",
+      "bytes": 71081,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C06.md",
+      "sha256_derivado": "12f9505d6f64dff02a1abdc7f6e86cb6a86c52e7d6d25b7e65f43b81566dc6c3",
+      "trecho_confirmado": "No caso dos autos, o prazo de 10 (dez) dias, previsto no art. 8º da Lei n. 11.101/2005, para apresentar impugnação à habilitação de crédito, deve ser contado em dias corridos."
+    },
+    {
+      "id": "C07",
+      "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=17%2F06%2F2025&num_registro=202203449136",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:54:50.665264+00:00",
+      "status": "Firecrawl PDF 200; inteiro teor extraído; trecho confirmado",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C07.json",
+      "sha256_bruto": "a57970c5d3728b7ebce3fc17ced35d625f3a2116c6dd482d7a7c7151b418e380",
+      "bytes": 89723,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C07.md",
+      "sha256_derivado": "c90b441cad627c270b33d6c51f8e9dfcc3e41a50a3af5042df01dde20e43c3ab",
+      "trecho_confirmado": "Ao submeter esse crédito, todavia, à limitação de valor prevista no art. 83, I, da Lei n. 11.101/2005, o Tribunal de origem violou os arts. 67 e 84 do mesmo diploma, pois aplicou regra própria dos créditos concursais a crédito extraconcursal."
+    },
+    {
+      "id": "C08",
+      "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=17%2F03%2F2022&num_registro=202002090307",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:54:50.778112+00:00",
+      "status": "Firecrawl PDF 200; inteiro teor extraído; trecho confirmado",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C08.json",
+      "sha256_bruto": "7bb400b43249149e33d0c01d07c55787d5f8e13f3cd453b81d7262dd43fb3d5c",
+      "bytes": 51945,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C08.md",
+      "sha256_derivado": "eda7afe87fa21d62c9500ac6dd831c88ce0b4601ddc65e64b99c842657a63a96",
+      "trecho_confirmado": "Na hipótese de autofalência, inexistindo protestos contra a devedora, o termo legal deve ser fixado em até 90 (noventa) dias antes da distribuição do pedido."
+    },
+    {
+      "id": "C09",
+      "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=03%2F02%2F2017&num_registro=201501137672",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:54:50.884625+00:00",
+      "status": "Firecrawl PDF 200; inteiro teor extraído; trecho confirmado",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C09.json",
+      "sha256_bruto": "e703478d8bc8fc3d5077c0316bc7584e0486e2923d93fc884ce8258dc956ba67",
+      "bytes": 43173,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C09.md",
+      "sha256_derivado": "73c1eadbe427323987c9ade9ad1e8c186efcb898429c927d6097bb82d2efeaf1",
+      "trecho_confirmado": "DESNECESSIDADE DE APRESENTAÇÃO DE INDÍCIOS DE INSOLVÊNCIA DA DEVEDORA."
+    },
+    {
+      "id": "C10",
+      "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=25%2F09%2F2026&num_registro=202302780190",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:54:51.022168+00:00",
+      "status": "Firecrawl PDF 200; inteiro teor extraído; trecho confirmado",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/C10.json",
+      "sha256_bruto": "a0b26e2db4d63b54d6cc59a9bb17ba653024ce009cc2647f988eff44c0a2149a",
+      "bytes": 346959,
+      "arquivo_derivado": "_planning/falencia/.firecrawl-validacao/raw-grande/C10.md",
+      "sha256_derivado": "036983f4f562706711be5c4f01f2aaea53619ca9a2e2f7ebd80f7b91c89a6f68",
+      "trecho_confirmado": "Nos incidentes de habilitação e de impugnação de crédito em processos de recuperação judicial ou de falência: I) a condenação ao pagamento de honorários de sucumbência exige a efetiva instauração de controvérsia judicial entre as partes."
+    },
+    {
+      "id": "CTN191",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+      "data_acesso": "2026-10-25 UTC",
+      "data_captura": "2026-10-25T21:55:06.572199+00:00",
+      "status": "Firecrawl 200; art. 191 vigente confirmado; bruto HTML derivado da resposta",
+      "arquivo_bruto": "_planning/falencia/.firecrawl-validacao/raw-grande/CTN.json",
+      "sha256_bruto": "2230eca5c79ff7b07ab3ada94708c0e4e218572b68e07327d7ad24b2e155876f",
+      "bytes": 1034006,
+      "arquivo_html": "_planning/falencia/.firecrawl-validacao/raw-grande/CTN.html",
+      "sha256_html": "3cc9dc879aa1c15656e95f557985de592bdcb372984e26b3de13c62afd08ccc5",
+      "localizador": "context/ctn-art-191.md:8"
+    }
+  ],
+  "leituras": [
+    {
+      "arquivo": "jurisprudencia-verificada.md",
+      "sha256": "b9c9e78288e03ee209907432409862f842498d18693a170c3ee6533a6b253864"
+    },
+    {
+      "arquivo": "ctn-art-191.md",
+      "sha256": "251b3d94b3cb13e46a98a8a2ea0ee9567e65acfa92f44ffc3dd73839d11a9376"
+    }
+  ],
+  "atualizacao": "Fix QA ouro 25/10/2026: frase inteira em C06, C07, C08 e C10; C02 item 7, C03 item 4, C04 com fundamento legal (corte só de nome e CNPJ), C05 item 3, II; SHA das leituras recalculado."
+}

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Falência Adv-OS carregado; um polo por caso; fontes locais e revisão final obrigatória pela revisao-final-falencia; minutas sujeitas à revisão humana'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

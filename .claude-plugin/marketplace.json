@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "falencia-adv-os-marketplace",
+  "description": "Falência Adv-OS — apoio ao advogado de uma parte na falência (credor, devedor ou terceiro restituidor), com fonte capturada, conta aberta e revisão final.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "falencia-adv-os",
+      "source": "./falencia-adv-os",
+      "description": "Apoio ao advogado de uma parte na falência — credor, devedor ou terceiro restituidor, em casos separados: pedido de falência, defesa e depósito, autofalência, habilitação, divergência e impugnação de crédito, classificação e quadro-geral, restituição de bens, fiscalização da arrecadação e da venda, rateio, contas, encerramento, extinção das obrigações e recursos. Fontes oficiais capturadas, conta aberta com scripts só para as contas de regra fechada e revisão final antes de toda entrega.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}
