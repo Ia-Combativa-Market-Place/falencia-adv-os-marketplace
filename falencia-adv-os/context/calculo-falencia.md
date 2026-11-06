@@ -1,6 +1,6 @@
 # Cálculo de falência — métodos e limites
 
-Métodos do inventário. H02–H05 têm scripts apenas aritméticos; casos e ouro aguardam conferência do Doc. H01 e H06–H09 sem script, PENDENTE DE FONTE no método aberto.
+Métodos do inventário. H02–H05 têm scripts apenas aritméticos; os quatro casos de referência abaixo foram conferidos pelo Doc em 06/11/2026; os demais casos de ouro aguardam conferência do Doc. H01 e H06–H09 sem script, PENDENTE DE FONTE no método aberto.
 
 | Conta | Consumidoras propostas | C1: número de saída | C2: regra e selo | C3: custo do erro | Entradas/tabelas | Prio/engine e decisão |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ H06: principal + correção por método comprovado + juros por método comprovad
 
 ## Casos de referência resolvidos à mão
 
-Dados inventados; o SM de R$ 1.000,00 é parâmetro de teste, nunca o valor legal vigente. Os quatro casos vêm dos casos-ouro da pesquisa e **aguardam conferência do advogado**. Cada bloco `json referencia` é conferido pelos testes contra o script: se o método aqui mudar, o teste muda junto.
+Dados inventados; o SM de R$ 1.000,00 é parâmetro de teste, nunca o valor legal vigente. Os quatro casos vêm dos casos-ouro da pesquisa e foram **conferidos pelo Doc em 06/11/2026**, na aritmética e nos parâmetros legais (art. 94 I, 40 SM; art. 83 §1º, garantia até o valor do bem; art. 83 I, teto de 150 SM com excedente ao art. 83 VI c; art. 158 II, mais de 25%). Cada bloco `json referencia` é conferido pelos testes contra o script: se o método aqui mudar, o teste muda junto.
 
 **Aviso fixo:** a conta aberta é feita à mão. Quando ela sai sem o script ter rodado com exit 0, a entrega diz "Conta não conferida por script."
 
@@ -112,7 +112,7 @@ Envelope: objeto `ficticio` (booleano explícito), `entrada` (objeto) e, para da
 
 Exit 0 = aritmética condicionada com parâmetros, fonte, versão, memória, resultado e aviso. O campo `parametros` preserva as entradas; `parametros_usados` ecoa o envelope usado (`ficticio`, `entrada`, `fonte_parametros`). Cada script expõe `build_parser()` para auditoria por importação sem executar a CLI. Exceção imprevista vira JSON genérico e exit 2, sem traceback nem mensagem interna. Exit 2 = entrada inválida e sem resultado. Exit 3 = fórmula aberta, campos faltantes e estado específico: dado/documento do caso → PENDENTE DE PROVA; tabela/método/SM → PENDENTE DE FONTE; resultados não calculados. Premissa booleana omitida = pendência; premissa falsa = fórmula aberta sem conclusão jurídica; tipo de premissa inválido = erro de entrada. Natureza acidentária no modo art83 = exit 3, sem aplicar teto. Nenhum estado de minuta é atribuído pelo script. Toda saída passa pela revisão final única antes da entrega ao advogado.
 
-Os arquivos golden foram extraídos/derivados dos 15 casos da pesquisa, preservados. **Aguarda conferência do Doc** em todos: regressão provisória, não ouro jurídico aprovado. Casos derivados trazem origem e alteração; não corrigem o gabarito para forçar teste verde. H01 e H06–H09 não têm script.
+Os arquivos golden foram extraídos/derivados dos 15 casos da pesquisa, preservados. Os quatro iguais aos casos de referência acima (H02–H05) foram **conferidos pelo Doc em 06/11/2026**; os demais **aguardam conferência do Doc**: regressão provisória, não ouro jurídico aprovado. Casos derivados trazem origem e alteração; não corrigem o gabarito para forçar teste verde. H01 e H06–H09 não têm script.
 
 ### Pendências e leitura de H05
 
