@@ -6,8 +6,8 @@ Produto vendido sob licença de uso: o código está em repositório público pa
 
 ## Instalação
 
-- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/sbroggioadv/falencia-adv-os-marketplace` → Sincronizar; depois, em Plugins › Meus, instale **falencia-adv-os**.
-- **Claude Code:** `claude plugin marketplace add sbroggioadv/falencia-adv-os-marketplace` e `claude plugin install falencia-adv-os@falencia-adv-os-marketplace`.
+- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/Ia-Combativa-Market-Place/falencia-adv-os-marketplace` → Sincronizar; depois, em Plugins › Meus, instale **falencia-adv-os**.
+- **Claude Code:** `claude plugin marketplace add Ia-Combativa-Market-Place/falencia-adv-os-marketplace` e `claude plugin install falencia-adv-os@falencia-adv-os-marketplace`.
 
 Depois de instalar, rode `/falencia-install` e conduza o caso por `/falencia-master`. Toda entrega passa pela revisão final do plugin e é minuta para revisão do advogado; o plugin não promete decretação, extinção nem recebimento.
 

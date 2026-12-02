@@ -6,10 +6,10 @@ Use `/falencia-install` para configurar escritório/pasta privada e `/falencia-m
 
 ## Instalação
 
-No Claude Desktop (Cowork): Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/sbroggioadv/falencia-adv-os-marketplace` → Sincronizar; depois, em Plugins › Meus, instale **falencia-adv-os**. No Claude Code:
+No Claude Desktop (Cowork): Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/Ia-Combativa-Market-Place/falencia-adv-os-marketplace` → Sincronizar; depois, em Plugins › Meus, instale **falencia-adv-os**. No Claude Code:
 
 ```
-/plugin install falencia-adv-os --marketplace sbroggioadv/falencia-adv-os-marketplace
+/plugin install falencia-adv-os --marketplace Ia-Combativa-Market-Place/falencia-adv-os-marketplace
 ```
 
 ## Leitura precisa das fontes
